@@ -1,0 +1,15 @@
+CODE:
+# Trier chaque liste séparément
+list1 = [10, 20, 38, 3]
+list2 = [3, 6, 87, 3]
+
+list1.sort()
+list2.sort()
+
+# Calculer la somme totale des éléments des deux listes
+sum_lists = sum(list1) + sum(list2)
+
+RESULTAT:
+list1 triée : [3, 10, 20, 38]
+list2 triée : [3, 3, 6, 87]
+Somme totale des éléments : 170
